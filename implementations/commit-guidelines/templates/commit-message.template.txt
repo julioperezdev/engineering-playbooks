@@ -1,0 +1,5 @@
+<type>(<scope>): <short imperative description> <ISSUE-ID>
+
+<why this change exists, when the subject line is not enough>
+
+<footer, for example: Closes ISSUE-123 or BREAKING CHANGE: ...>

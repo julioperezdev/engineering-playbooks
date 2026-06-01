@@ -5,7 +5,7 @@ Repositorio de playbooks, skills, prompts, templates e instrucciones reutilizabl
 Este repositorio nace con foco inicial en:
 - specification documents,
 - backend development,
-- Clean Architecture,
+- backend architecture,
 - observabilidad,
 - validación de DTOs,
 - convenciones de commits,
@@ -63,7 +63,7 @@ Ejemplos de uso que este repositorio busca cubrir:
 
 ### Backend
 - generación de estructuras base en Spring Boot,
-- uso de Clean Architecture,
+- arquitectura backend por dominios,
 - creación de DTOs request/response,
 - validaciones con Bean Validation,
 - diseño de controllers delgados,
@@ -112,10 +112,10 @@ Ejemplos de uso que este repositorio busca cubrir:
 │   │   ├── SKILL.md
 │   │   ├── templates/
 │   │   └── checklists/
-│   ├── clean-architecture-springboot/
+│   ├── backend-architecture-springboot/
 │   │   ├── SKILL.md
-│   │   ├── templates/
-│   │   └── examples/
+│   │   ├── examples/
+│   │   └── checklists/
 │   ├── structured-logging-cloudwatch/
 │   │   ├── SKILL.md
 │   │   ├── queries/
@@ -123,9 +123,11 @@ Ejemplos de uso que este repositorio busca cubrir:
 │   ├── spring-dto-validator/
 │   │   ├── SKILL.md
 │   │   └── templates/
-│   ├── commit-message-rfc/
+│   ├── commit-guidelines/
 │   │   ├── SKILL.md
-│   │   └── templates/
+│   │   ├── templates/
+│   │   ├── examples/
+│   │   └── checklists/
 │   └── release-cherrypick-rfc/
 │       ├── SKILL.md
 │       ├── templates/
@@ -172,10 +174,10 @@ Este repositorio sigue algunos principios base:
 Los primeros módulos que tiene sentido crear en este repositorio son:
 
 - `specification-document`
-- `clean-architecture-springboot`
+- `backend-architecture-springboot`
 - `structured-logging-cloudwatch`
 - `spring-dto-validator`
-- `commit-message-rfc`
+- `commit-guidelines`
 - `release-cherrypick-rfc`
 
 Estos cubren una base muy útil para documentación, backend y delivery.
